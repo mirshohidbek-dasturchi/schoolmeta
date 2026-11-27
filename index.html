@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta IT School | Zamonaviy Dasturlash va Kiberxavfsizlik Akademiyasi</title>
+    <meta name="description" content="Meta IT School - Frontend, Backend va Kiberxavfsizlik bo'yicha xalqaro darajadagi zamonaviy IT o'quv markazi. Oyiga atigi 480 000 so'm.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/meta.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cyber Background Mesh & Glowing Orbs -->
+    <div class="cyber-bg">
+        <div class="cyber-grid"></div>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <canvas id="matrixCanvas"></canvas>
+    </div>
+
+    <!-- 1. NAVBAR (Sticky & 9 Sections) -->
+    <header class="navbar-wrapper">
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <div class="logo-icon logo-img-box">
+                    <img src="images/meta.png" alt="Meta IT School Logo" class="logo-img">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">META<span class="brand-gradient">.IT</span></span>
+                    <span class="logo-sub">SCHOOL</span>
+                </div>
+            </a>
+
+            <!-- 9 Nav Menu Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-item active"><i class="fa-solid fa-house-chimney"></i> Bosh sahifa</a></li>
+                <li><a href="#courses" class="nav-item"><i class="fa-solid fa-graduation-cap"></i> Kurslar</a></li>
+                <li><a href="#tracks" class="nav-item"><i class="fa-solid fa-code-fork"></i> Yo'nalishlar</a></li>
+                <li><a href="#cybersecurity" class="nav-item cyber-link"><i class="fa-solid fa-shield-halved"></i> Kiberxavfsizlik</a></li>
+                <li><a href="#mentors" class="nav-item"><i class="fa-solid fa-chalkboard-user"></i> Ustozlar</a></li>
+                <li><a href="#pricing" class="nav-item"><i class="fa-solid fa-tags"></i> Narxlar</a></li>
+                <li><a href="#why-us" class="nav-item"><i class="fa-solid fa-star"></i> Nega biz?</a></li>
+                <li><a href="#location" class="nav-item"><i class="fa-solid fa-map-location-dot"></i> Lokatsiya</a></li>
+                <li><a href="#contact" class="nav-item"><i class="fa-solid fa-headset"></i> Aloqa</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn btn-glow btn-register open-modal-btn">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Ro'yxatdan o'tish</span>
+                </button>
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menyu ochish">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION (Bosh sahifa) -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-tech">
+                        <span class="pulse-dot"></span>
+                        <i class="fa-solid fa-bolt"></i> Yangi qabul ochiq • 2026 Qishki mavsum
+                    </div>
+                    <h1 class="hero-title">
+                        Kelajak Kasblarini <br>
+                        <span class="gradient-text">Meta IT School</span> Bilan <br>
+                        Professional Darajada O'rganing
+                    </h1>
+                    <p class="hero-desc">
+                        Frontend, Backend va Kiberxavfsizlik bo'yicha amaliyotga asoslangan zamonaviy ta'lim.
+                        Xalqaro tajribaga ega mentorlardan real loyihalar ustida ta'lim oling va IT bozoriga ishonch bilan qadam qo'ying.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary open-modal-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Kursga yozilish</span>
+                        </button>
+                        <a href="#courses" class="btn btn-secondary">
+                            <i class="fa-solid fa-compass"></i>
+                            <span>Kurslarni ko'rish</span>
+                        </a>
+                    </div>
+
+                    <!-- Live Highlight Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <h3 class="stat-num" data-count="1500">1,500+</h3>
+                            <p class="stat-label">Muvaffaqiyatli Bitiruvchilar</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-num" data-count="94">94%</h3>
+                            <p class="stat-label">Ish bilan ta'minlanish</p>
+                        </div>
+                        <div class="stat-card highlight-price-stat">
+                            <h3 class="stat-num glow-text">480 000 <span class="currency">so'm</span></h3>
+                            <p class="stat-label">Oylik hamyonbop to'lov</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-terminal-card glass-panel">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">meta_it_engine.js</span>
+                            <span class="terminal-status"><i class="fa-solid fa-circle-check"></i> LIVE</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="code-line"><span class="token-keyword">const</span> <span class="token-variable">student</span> = <span class="token-keyword">new</span> <span class="token-class">FutureDeveloper</span>({</p>
+                            <p class="code-line indent-1">name: <span class="token-string">"Sizning Ismingiz"</span>,</p>
+                            <p class="code-line indent-1">school: <span class="token-string">"Meta IT School"</span>,</p>
+                            <p class="code-line indent-1">specialty: [<span class="token-string">"Frontend"</span>, <span class="token-string">"Backend"</span>, <span class="token-string">"CyberSec"</span>],</p>
+                            <p class="code-line indent-1">monthlyPrice: <span class="token-number">480000</span>, <span class="token-comment">// UZS</span></p>
+                            <p class="code-line indent-1">mentors: <span class="token-string">"International Ex-FAANG & EPAM"</span></p>
+                            <p class="code-line">});</p>
+                            <p class="code-line mt-2"><span class="token-keyword">await</span> student.<span class="token-func">launchCareer</span>({</p>
+                            <p class="code-line indent-1">status: <span class="token-string">"Hired in Top Tech Companies"</span></p>
+                            <p class="code-line">});</p>
+                        </div>
+                        <div class="floating-tech-badge badge-top-right">
+                            <i class="fa-brands fa-react text-cyan"></i> React 19
+                        </div>
+                        <div class="floating-tech-badge badge-mid-left">
+                            <i class="fa-brands fa-node-js text-green"></i> Node.js & Nest
+                        </div>
+                        <div class="floating-tech-badge badge-bottom-right">
+                            <i class="fa-solid fa-shield-virus text-purple"></i> Kali & SOC
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. KURSLAR (Courses Section) -->
+        <section id="courses" class="courses-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-layer-group"></i> O'quv Dasturlari</span>
+                    <h2 class="section-title">Eng Talabgir IT <span class="gradient-text">Kurslarimiz</span></h2>
+                    <p class="section-subtitle">
+                        Noldan boshlab Junior+ va Middle darajasigacha bo'lgan to'liq amaliy o'quv dasturlari. 
+                        Barcha kurslar oylik to'lovi bir xil — atigi <strong class="text-glow-accent">480 000 so'm</strong>!
+                    </p>
+                </div>
+
+                <div class="courses-grid">
+                    <!-- Course 1: Frontend -->
+                    <div class="course-card glass-panel" data-category="frontend">
+                        <div class="course-badge">Ommabop</div>
+                        <div class="course-icon-box icon-cyan">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <h3 class="course-title">Frontend React & Next.js Pro</h3>
+                        <p class="course-desc">Zamonaviy interfeyslar, SPA veb-ilovalar, React 19, TypeScript va Next.js ekotizimini chuqur o'rganing.</p>
+                        
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 6 oy</span>
+                            <span><i class="fa-solid fa-signal"></i> Noldan Pro</span>
+                            <span><i class="fa-solid fa-laptop-code"></i> 12+ Loyiha</span>
+                        </div>
+
+                        <div class="tech-stack-pills">
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript</span>
+                            <span>TypeScript</span>
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>Tailwind</span>
+                        </div>
+
+                        <div class="course-pricing-row">
+                            <div>
+                                <span class="price-caption">Oylik to'lov</span>
+                                <div class="price-tag">480 000 <span>so'm/oy</span></div>
+                            </div>
+                            <button class="btn btn-sm btn-outline open-modal-btn" data-track="frontend">
+                                <span>Tanlash</span> <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 2: Backend -->
+                    <div class="course-card glass-panel" data-category="backend">
+                        <div class="course-badge badge-green">Top Daromad</div>
+                        <div class="course-icon-box icon-emerald">
+                            <i class="fa-brands fa-node"></i>
+                        </div>
+                        <h3 class="course-title">Backend Node.js & Python Architecture</h3>
+                        <p class="course-desc">Yuqori yuklamali tizimlar (High-load), API xizmatlar, ma'lumotlar bazalari, Docker va Microservice arxitekturasi.</p>
+                        
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 7 oy</span>
+                            <span><i class="fa-solid fa-signal"></i> Noldan Pro</span>
+                            <span><i class="fa-solid fa-server"></i> 15+ API & DB</span>
+                        </div>
+
+                        <div class="tech-stack-pills">
+                            <span>Node.js</span>
+                            <span>NestJS</span>
+                            <span>PostgreSQL</span>
+                            <span>MongoDB</span>
+                            <span>Redis</span>
+                            <span>Docker</span>
+                        </div>
+
+                        <div class="course-pricing-row">
+                            <div>
+                                <span class="price-caption">Oylik to'lov</span>
+                                <div class="price-tag">480 000 <span>so'm/oy</span></div>
+                            </div>
+                            <button class="btn btn-sm btn-outline open-modal-btn" data-track="backend">
+                                <span>Tanlash</span> <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Course 3: Cybersecurity -->
+                    <div class="course-card glass-panel featured-cyber-card" data-category="cyber">
+                        <div class="course-badge badge-purple">Eksklyuziv</div>
+                        <div class="course-icon-box icon-purple">
+                            <i class="fa-solid fa-user-secret"></i>
+                        </div>
+                        <h3 class="course-title">Kiberxavfsizlik & Etik Xakerlik</h3>
+                        <p class="course-desc">Penetratsion testlash, tarmoq himoyasi, OWASP zaifliklar tahlili, kriptografiya va xakerlik hujumlarini qaytarish san'ati.</p>
+                        
+                        <div class="course-meta">
+                            <span><i class="fa-regular fa-clock"></i> 6 oy</span>
+                            <span><i class="fa-solid fa-signal"></i> Fundamental</span>
+                            <span><i class="fa-solid fa-shield-virus"></i> 50+ Lab & CTF</span>
+                        </div>
+
+                        <div class="tech-stack-pills">
+                            <span>Kali Linux</span>
+                            <span>Metasploit</span>
+                            <span>Wireshark</span>
+                            <span>Burp Suite</span>
+                            <span>SOC Ops</span>
+                            <span>OWASP</span>
+                        </div>
+
+                        <div class="course-pricing-row">
+                            <div>
+                                <span class="price-caption">Oylik to'lov</span>
+                                <div class="price-tag text-purple-glow">480 000 <span>so'm/oy</span></div>
+                            </div>
+                            <button class="btn btn-sm btn-glow-purple open-modal-btn" data-track="cyber">
+                                <span>Tanlash</span> <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. YO'NALISHLAR (Frontend vs Backend - Batafsil solishtiruv va Roadmap) -->
+        <section id="tracks" class="tracks-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-arrows-split-up-and-left"></i> Karyera Tanlovi</span>
+                    <h2 class="section-title">Frontendmi yoki <span class="gradient-text">Backend?</span></h2>
+                    <p class="section-subtitle">
+                        Ikkala yo'nalish ham IT olamida eng yuqori maoshli hisoblanadi. O'zingizga mos bo'lgan yo'nalishni chuqurroq ko'rib chiqing.
+                    </p>
+                </div>
+
+                <div class="tracks-grid">
+                    <!-- Frontend Track Card -->
+                    <div class="track-card glass-panel">
+                        <div class="track-header">
+                            <div class="track-title-wrap">
+                                <span class="track-label frontend-label"><i class="fa-solid fa-palette"></i> Client-Side Architecture</span>
+                                <h3>Frontend Dasturlash</h3>
+                            </div>
+                            <span class="track-icon-lg text-cyan"><i class="fa-solid fa-desktop"></i></span>
+                        </div>
+                        <p class="track-intro">
+                            Foydalanuvchi ko'radigan va o'zaro ta'sirlashadigan har bir tugma, animatsiya va veb-sahifalar dizaynini jonlantiruvchi muhandislik.
+                        </p>
+
+                        <div class="roadmap-block">
+                            <h4 class="roadmap-title"><i class="fa-solid fa-route text-cyan"></i> O'rganish Bosqichlari:</h4>
+                            <ul class="roadmap-list">
+                                <li>
+                                    <span class="step-num">01</span>
+                                    <div>
+                                        <strong>HTML5, Zamonaviy CSS3 & Sass</strong>
+                                        <p>Semantik maketlar, Flexbox, CSS Grid, responsiv dizayn va animatsiyalar.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">02</span>
+                                    <div>
+                                        <strong>JavaScript Core & ES6+ / TypeScript</strong>
+                                        <p>Asinxronlik (Promises, async/await), DOM Manipulation, Event Loop va OOP.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">03</span>
+                                    <div>
+                                        <strong>React 19 & Redux Toolkit</strong>
+                                        <p>Komponentlar arxitekturasi, Custom Hooks, Context API va State Management.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">04</span>
+                                    <div>
+                                        <strong>Next.js 15 App Router & SSR</strong>
+                                        <p>Server Components, SEO optimizatsiyasi, Tailwind CSS va Vercel deployment.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="track-footer">
+                            <div class="salary-box">
+                                <span>O'rtacha maosh:</span>
+                                <strong>$600 - $3,500+</strong>
+                            </div>
+                            <button class="btn btn-outline open-modal-btn" data-track="frontend">
+                                <i class="fa-solid fa-check"></i> Frontendni tanlayman
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Backend Track Card -->
+                    <div class="track-card glass-panel">
+                        <div class="track-header">
+                            <div class="track-title-wrap">
+                                <span class="track-label backend-label"><i class="fa-solid fa-server"></i> Server-Side Architecture</span>
+                                <h3>Backend Dasturlash</h3>
+                            </div>
+                            <span class="track-icon-lg text-green"><i class="fa-solid fa-database"></i></span>
+                        </div>
+                        <p class="track-intro">
+                            Tizimning miyasi: serverlar, API marshrutlash, xavfsiz autentifikatsiya, katta hajmli ma'lumotlar bazasi va bulutli texnologiyalar.
+                        </p>
+
+                        <div class="roadmap-block">
+                            <h4 class="roadmap-title"><i class="fa-solid fa-route text-green"></i> O'rganish Bosqichlari:</h4>
+                            <ul class="roadmap-list">
+                                <li>
+                                    <span class="step-num step-green">01</span>
+                                    <div>
+                                        <strong>Node.js, Express & TypeScript / Python</strong>
+                                        <p>Server yaratish, RESTful API standartlari, middleware va MVC arxitekturasi.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num step-green">02</span>
+                                    <div>
+                                        <strong>PostgreSQL, MongoDB & Prisma / TypeORM</strong>
+                                        <p>Relyatsion va no-relyatsion bazalar, SQL so'rovlar optimizatsiyasi va indekslar.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num step-green">03</span>
+                                    <div>
+                                        <strong>Xavfsizlik & Autentifikatsiya (JWT, OAuth)</strong>
+                                        <p>Role-Based Access Control, Shifrlash, Redis kesh tizimi va Rate Limiting.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num step-green">04</span>
+                                    <div>
+                                        <strong>Docker, Microservices & CI/CD Pipelines</strong>
+                                        <p>Konteynerlashtirish, RabbitMQ xabarlar navbati, AWS/VPS bulutli serverlar.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="track-footer">
+                            <div class="salary-box">
+                                <span>O'rtacha maosh:</span>
+                                <strong>$700 - $4,000+</strong>
+                            </div>
+                            <button class="btn btn-outline-green open-modal-btn" data-track="backend">
+                                <i class="fa-solid fa-check"></i> Backendni tanlayman
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. KIBERXAVFSIZLIK (Cybersecurity - Katta va e'tiborni tortuvchi banner) -->
+        <section id="cybersecurity" class="cybersecurity-section section-padding">
+            <div class="container">
+                <div class="cyber-mega-banner glass-panel">
+                    <div class="cyber-radar-glow"></div>
+                    
+                    <div class="cyber-banner-grid">
+                        <div class="cyber-banner-content">
+                            <div class="cyber-status-badge">
+                                <span class="radar-ping"></span>
+                                <i class="fa-solid fa-shield-cat"></i> Maxsus Strategik Yo'nalish
+                            </div>
+                            <h2 class="cyber-headline">
+                                Kiberxavfsizlik va <br>
+                                <span class="neon-purple-text">Etik Xakerlik (Ethical Hacking)</span>
+                            </h2>
+                            <p class="cyber-lead">
+                                Raqamli olamni global xakerlik hujumlari, ma'lumotlar sizib chiqishi va kiberjinoyatlardan himoya qiling. 
+                                Biz bilan birga eng zamonaviy vositalar va haqiqiy server laboratoriyalarida amaliyot o'tayapsiz.
+                            </p>
+
+                            <div class="cyber-features-list">
+                                <div class="cyber-feat-item">
+                                    <div class="feat-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                                    <div>
+                                        <h4>Penetration Testing</h4>
+                                        <p>Veb va tarmoq zaifliklarini professional tarzda aniqlash va bartaraf etish.</p>
+                                    </div>
+                                </div>
+                                <div class="cyber-feat-item">
+                                    <div class="feat-icon"><i class="fa-solid fa-network-wired"></i></div>
+                                    <div>
+                                        <h4>Tarmoq va Server Himoyasi</h4>
+                                        <p>Firewall, IDS/IPS, VPN va xavfsiz protokollarni sozlash.</p>
+                                    </div>
+                                </div>
+                                <div class="cyber-feat-item">
+                                    <div class="feat-icon"><i class="fa-solid fa-lock"></i></div>
+                                    <div>
+                                        <h4>OWASP Top 10 & Kriptografiya</h4>
+                                        <p>SQL Injection, XSS, CSRF va shifrlash algoritmlarini amalda o'rganish.</p>
+                                    </div>
+                                </div>
+                                <div class="cyber-feat-item">
+                                    <div class="feat-icon"><i class="fa-solid fa-certificate"></i></div>
+                                    <div>
+                                        <h4>Xalqaro Sertifikatlar</h4>
+                                        <p>CEH, CompTIA Security+ va OSCP imtihonlariga to'liq tayyorgarlik.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cyber-cta-wrap">
+                                <div class="cyber-price-pill">
+                                    <span>Maxsus narx:</span>
+                                    <strong>480 000 so'm / oy</strong>
+                                </div>
+                                <button class="btn btn-glow-purple btn-lg open-modal-btn" data-track="cyber">
+                                    <i class="fa-solid fa-user-shield"></i>
+                                    <span>Kiberxavfsizlik Kursiga Yozilish</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="cyber-banner-terminal">
+                            <div class="terminal-mockup">
+                                <div class="mockup-header">
+                                    <span class="m-dot red"></span>
+                                    <span class="m-dot yellow"></span>
+                                    <span class="m-dot green"></span>
+                                    <span class="m-title">root@meta-security:~# (Terminal)</span>
+                                </div>
+                                <div class="mockup-code" id="cyberTerminalCode">
+                                    <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">nmap -sV -sC -T4 192.168.1.105</span></div>
+                                    <div class="t-line text-muted">Starting Nmap 7.94 ( https://nmap.org )</div>
+                                    <div class="t-line"><span class="t-success">PORT 80/tcp OPEN</span>  http  Apache 2.4.52</div>
+                                    <div class="t-line"><span class="t-success">PORT 443/tcp OPEN</span> ssl/http OpenSSL 3.0.2</div>
+                                    <div class="t-line"><span class="t-warning">PORT 22/tcp OPEN</span>  ssh   OpenSSH 8.9p1</div>
+                                    <div class="t-line mt-2"><span class="t-prompt">$</span> <span class="t-cmd">python3 exploit_guard.py --audit</span></div>
+                                    <div class="t-line text-cyan">[+] Analyzing SSL/TLS ciphers... OK</div>
+                                    <div class="t-line text-cyan">[+] Checking OWASP Top 10 vulnerabilities... Clean</div>
+                                    <div class="t-line text-purple-glow">[✓] SYSTEM PROTECTED BY META CYBER DEFENSE</div>
+                                    <div class="radar-box">
+                                        <div class="radar-circle">
+                                            <div class="radar-line"></div>
+                                            <span class="blip blip-1"></span>
+                                            <span class="blip blip-2"></span>
+                                        </div>
+                                        <span class="radar-caption"><i class="fa-solid fa-satellite-dish"></i> Faol Tarmoq Skanneri: 100% Himoyalangan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. USTOZLAR (Mentors Section - 3 nafar mentorlar) -->
+        <section id="mentors" class="mentors-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-award"></i> Kuchli Jamoa</span>
+                    <h2 class="section-title">Tajribali <span class="gradient-text">Ustozlarimiz</span></h2>
+                    <p class="section-subtitle">
+                        Meta IT School'da o'z sohasining kuchli mutaxassislari va amaliyotchi mentorlaridan ta'lim oling.
+                    </p>
+                </div>
+
+                <div class="mentors-grid">
+                    <!-- Mentor 1: Xurshidbek -->
+                    <div class="mentor-card glass-panel">
+                        <div class="mentor-img-wrapper">
+                            <img src="images/xurshidbek.png" alt="Xurshidbek" class="mentor-img" loading="lazy">
+                            <div class="mentor-company-badge">
+                                <i class="fa-solid fa-code text-cyan"></i> Meta IT School
+                            </div>
+                        </div>
+                        <div class="mentor-info">
+                            <span class="mentor-role">Frontend & Web Mentor</span>
+                            <h3 class="mentor-name">Xurshidbek</h3>
+                            <p class="mentor-exp"><i class="fa-solid fa-briefcase"></i> Amaliyotchi Dasturchi & Mentor</p>
+                            <p class="mentor-bio">
+                                Zamonaviy veb-texnologiyalar, Frontend arxitekturasi va real loyihalarni noldan yaratish bo'yicha tajribali ustoz.
+                            </p>
+                            <div class="mentor-skills">
+                                <span>HTML5/CSS3</span>
+                                <span>JavaScript</span>
+                                <span>React</span>
+                                <span>Next.js</span>
+                            </div>
+                            <div class="mentor-socials">
+                                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://t.me" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 2: Muhammadnosir -->
+                    <div class="mentor-card glass-panel">
+                        <div class="mentor-img-wrapper">
+                            <img src="images/muhammadnosir.png" alt="Muhammadnosir" class="mentor-img" loading="lazy">
+                            <div class="mentor-company-badge">
+                                <i class="fa-solid fa-server text-green"></i> Meta IT School
+                            </div>
+                        </div>
+                        <div class="mentor-info">
+                            <span class="mentor-role">Backend & Architecture Mentor</span>
+                            <h3 class="mentor-name">Muhammadnosir</h3>
+                            <p class="mentor-exp"><i class="fa-solid fa-briefcase"></i> Server va API Mutaxassisi</p>
+                            <p class="mentor-bio">
+                                Kuchli server tizimlari, ma'lumotlar bazalari va yuqori yuklamali backend ilovalarni loyihalash bo'yicha mentor.
+                            </p>
+                            <div class="mentor-skills">
+                                <span>Node.js</span>
+                                <span>Python</span>
+                                <span>PostgreSQL</span>
+                                <span>REST API</span>
+                            </div>
+                            <div class="mentor-socials">
+                                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://t.me" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 3: Bunyodbek -->
+                    <div class="mentor-card glass-panel">
+                        <div class="mentor-img-wrapper">
+                            <img src="images/bunyodbek.png" alt="Bunyodbek" class="mentor-img" loading="lazy">
+                            <div class="mentor-company-badge">
+                                <i class="fa-solid fa-shield-halved text-purple"></i> Meta IT School
+                            </div>
+                        </div>
+                        <div class="mentor-info">
+                            <span class="mentor-role">Cybersecurity & Full-Stack Mentor</span>
+                            <h3 class="mentor-name">Bunyodbek</h3>
+                            <p class="mentor-exp"><i class="fa-solid fa-briefcase"></i> Kiberxavfsizlik & Dasturlash Ustoz</p>
+                            <p class="mentor-bio">
+                                Axborot xavfsizligi, tarmoq himoyasi va zamonaviy dasturlash texnologiyalari bo'yicha amaliy bilim ulashuvchi mentor.
+                            </p>
+                            <div class="mentor-skills">
+                                <span>Cybersecurity</span>
+                                <span>Linux</span>
+                                <span>Networking</span>
+                                <span>Full-Stack</span>
+                            </div>
+                            <div class="mentor-socials">
+                                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://t.me" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. NARXLAR VA TO'LOVLAR (Pricing Cards - Har bir kurs oylik 480 000 so'm) -->
+        <section id="pricing" class="pricing-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-hand-holding-dollar"></i> Shaffof Tariflar</span>
+                    <h2 class="section-title">Hamyonbop va <span class="gradient-text">Yagona Oylik To'lov</span></h2>
+                    <p class="section-subtitle">
+                        Hech qanday yashirin komissiyalar yoki to'lovlar yo'q! Barcha professional yo'nalishlarimiz uchun 
+                        oylik to'lov aniq va qat'iy belgilangan: <strong class="text-glow-accent">480 000 so'm</strong>.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Pricing Card 1 -->
+                    <div class="pricing-card glass-panel">
+                        <div class="pricing-header">
+                            <span class="pricing-pill">Front-End</span>
+                            <h3 class="tier-name">Frontend Dasturlash</h3>
+                            <p class="tier-desc">Veb-saytlar va interaktiv ilovalarning tashqi ko'rinishini professional darajada yarating.</p>
+                        </div>
+
+                        <div class="price-display">
+                            <span class="price-currency">UZS</span>
+                            <span class="price-amount">480 000</span>
+                            <span class="price-period">/ oyiga</span>
+                        </div>
+
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> Haftada 3 kun, 2 soatdan amaliy darslar</li>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> Har kuni 24/7 Coworking va mentor ko'magi</li>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> 10 dan ortiq real portfolio loyihalari</li>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> Git va GitHub bilan professional ishlash</li>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> Rezume tayyorlash va mock-interview</li>
+                                <li><i class="fa-solid fa-circle-check text-cyan"></i> Sertifikat va Karyera markazi ko'magi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn btn-primary btn-block open-modal-btn" data-track="frontend">
+                            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                            <span>Frontendga yozilish</span>
+                        </button>
+                    </div>
+
+                    <!-- Pricing Card 2 (Most Popular / Backend) -->
+                    <div class="pricing-card glass-panel featured-pricing">
+                        <div class="popular-ribbon">Eng Ko'p Tanlangan</div>
+                        <div class="pricing-header">
+                            <span class="pricing-pill pill-green">Back-End</span>
+                            <h3 class="tier-name">Backend Dasturlash</h3>
+                            <p class="tier-desc">Ma'lumotlar bazalari, murakkab biznes logika va xavfsiz server infratuzilmasini quring.</p>
+                        </div>
+
+                        <div class="price-display">
+                            <span class="price-currency">UZS</span>
+                            <span class="price-amount glow-text">480 000</span>
+                            <span class="price-period">/ oyiga</span>
+                        </div>
+
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Haftada 3 kun amaliy intensiv dars</li>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Node.js, NestJS va Python darsliklari</li>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Real Microservices & Docker laboratoriyasi</li>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Katta ma'lumotlar bazalari (SQL & NoSQL)</li>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Karyera markazi va 100% amaliyot kafolati</li>
+                                <li><i class="fa-solid fa-circle-check text-green"></i> Xalqaro namunadagi rasmiy diplom</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn btn-glow btn-block open-modal-btn" data-track="backend">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span>Backendga yozilish</span>
+                        </button>
+                    </div>
+
+                    <!-- Pricing Card 3 (Cybersecurity) -->
+                    <div class="pricing-card glass-panel">
+                        <div class="pricing-header">
+                            <span class="pricing-pill pill-purple">Xavfsizlik</span>
+                            <h3 class="tier-name">Kiberxavfsizlik Pro</h3>
+                            <p class="tier-desc">Etik xakerlik, tarmoq mudofaasi va tizimlarni har qanday buzg'unchilikdan asrash.</p>
+                        </div>
+
+                        <div class="price-display">
+                            <span class="price-currency">UZS</span>
+                            <span class="price-amount text-purple-glow">480 000</span>
+                            <span class="price-period">/ oyiga</span>
+                        </div>
+
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> Haftada 3 kun maxsus virtual laboratoriya</li>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> Kali Linux va penetratsion testlash darslari</li>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> CTF (Capture The Flag) musobaqalari</li>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> Xalqaro CEH & OSCP tayyorgarlik kursi</li>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> Real tizimlarni himoyalash amaliyoti</li>
+                                <li><i class="fa-solid fa-circle-check text-purple"></i> Davlat va xususiy sektorda ish topish ko'magi</li>
+                            </ul>
+                        </div>
+
+                        <button class="btn btn-glow-purple btn-block open-modal-btn" data-track="cyber">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Kiberkursga yozilish</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Money-back & Transparent notice -->
+                <div class="pricing-notice glass-panel">
+                    <div class="notice-icon"><i class="fa-solid fa-circle-info"></i></div>
+                    <div class="notice-text">
+                        <strong>Qulay to'lov shartlari:</strong> Oylik to'lovni Payme, Click, Uzum Bank yoki naqd pul shaklida amalga oshirish mumkin. 
+                        Birinchi sinov darsi — <strong>mutlaqo bepul!</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. NEGA AYNAN BIZ? (Why Us - Afzalliklar) -->
+        <section id="why-us" class="why-us-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-gem"></i> Bizning Ustunligimiz</span>
+                    <h2 class="section-title">Nega Aynan <span class="gradient-text">Meta IT School?</span></h2>
+                    <p class="section-subtitle">
+                        Biz shunchaki nazariya o'rgatmaymiz, biz sizni xalqaro IT kompaniyalar talabiga mos professional kadr sifatida shakllantiramiz.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-cyan">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>100% Amaliy Ta'lim</h3>
+                        <p>Darslarning 85% qismi bevosita kod yozish va real mijozlar talabidagi loyihalarni noldan yaratishga yo'naltirilgan.</p>
+                    </div>
+
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-purple">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3>Karyera Markazi Ko'magi</h3>
+                        <p>Bitiruvchilarga rezyume yozish, portfolio shakllantirish, LinkedIn profilini yuritish va ish topishda to'liq yordam beriladi.</p>
+                    </div>
+
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-emerald">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h3>24/7 Bepul Coworking</h3>
+                        <p>Darsdan tashqari vaqtlarda ham o'quv markazimizning yuqori tezlikdagi internet va qulay sharoitli kovorkingida kod yozishingiz mumkin.</p>
+                    </div>
+
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-red">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3>Xalqaro Sertifikat</h3>
+                        <p>Kursni muvaffaqiyatli tamomlagan har bir o'quvchiga chet elda ham qabul qilinadigan QR-kodli rasmiy sertifikat beriladi.</p>
+                    </div>
+
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-blue">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h3>Shaxsiy Mentor Nazorati</h3>
+                        <p>Har bir guruhga asosiy o'qituvchidan tashqari alohida amaliyotchi mentor biriktiriladi, bu esa savollarga tezkor javob berishni ta'minlaydi.</p>
+                    </div>
+
+                    <div class="feature-box glass-panel">
+                        <div class="feat-icon-box icon-yellow">
+                            <i class="fa-solid fa-shield-virus"></i>
+                        </div>
+                        <h3>Kiberxavfsizlik Laboratoriyasi</h3>
+                        <p>Haqiqiy serverlar va izolyatsiyalangan tarmoqlarda etik xakerlik amaliyotlarini bajarish imkonini beruvchi maxsus virtual poligon.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. LAKATSIYA VA ALOQA BO'LIMI (Location & Contact) -->
+        <section id="location" class="location-contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="fa-solid fa-map-pin"></i> Manzil & Aloqa</span>
+                    <h2 class="section-title">Biz Bilan <span class="gradient-text">Bog'laning</span></h2>
+                    <p class="section-subtitle">
+                        Zamonaviy o'quv markazimizga tashrif buyuring, bepul master-klasslarimizda ishtirok eting va muhitni his qiling!
+                    </p>
+                </div>
+
+                <div class="contact-location-grid">
+                    <!-- Info & Form Column -->
+                    <div class="contact-info-wrap glass-panel" id="contact">
+                        <h3 class="contact-title"><i class="fa-solid fa-envelope-open-text text-cyan"></i> Tezkor Xabar Qoldiring</h3>
+                        <p class="contact-desc">Telefon raqamingizni qoldiring, maslahatchilarimiz 10 daqiqa ichida siz bilan bog'lanishadi.</p>
+
+                        <form id="quickContactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="cName"><i class="fa-solid fa-user"></i> Ismingiz</label>
+                                <input type="text" id="cName" name="name" placeholder="Masalan: Azizbek Karimov" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cPhone"><i class="fa-solid fa-phone"></i> Telefon raqamingiz</label>
+                                <input type="tel" id="cPhone" name="phone" placeholder="+998 (90) 123-45-67" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cTrackSelect"><i class="fa-solid fa-laptop-code"></i> Qiziqayotgan yo'nalishingiz</label>
+                                <select id="cTrackSelect" name="course" required>
+                                    <option value="" disabled selected>Yo'nalishni tanlang</option>
+                                    <option value="Frontend Development">Frontend Dasturlash (480 000 so'm/oy)</option>
+                                    <option value="Backend Development">Backend Dasturlash (480 000 so'm/oy)</option>
+                                    <option value="Cybersecurity">Kiberxavfsizlik & Xakerlik (480 000 so'm/oy)</option>
+                                    <option value="Konsultatsiya">Umumiy IT Maslahat / Test darsi</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cMessage"><i class="fa-solid fa-comment-dots"></i> Qo'shimcha savolingiz (ixtiyoriy)</label>
+                                <textarea id="cMessage" name="message" rows="3" placeholder="Savollaringiz bo'lsa yozib qoldiring..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Xabar yuborish</span>
+                            </button>
+                        </form>
+
+                        <div class="contact-meta-cards">
+                            <div class="meta-item">
+                                <div class="meta-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h5>Bizning Manzil:</h5>
+                                    <p>Toshkent shahar, Chilonzor tumani, Bunyodkor shoh ko'chasi, 42-uy (Mo'ljal: Mirzo Ulug'bek metrosi yonida)</p>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div>
+                                    <h5>Telefon Raqamlar:</h5>
+                                    <p><a href="tel:+998712000099">+998 (71) 200-00-99</a> | <a href="tel:+998901234567">+998 (90) 123-45-67</a></p>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <div class="meta-icon"><i class="fa-regular fa-clock"></i></div>
+                                <div>
+                                    <h5>Ish Grafigi:</h5>
+                                    <p>Dushanba - Shanba: 09:00 dan 21:00 gacha (Yakshanba: Coworking ochiq)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-wrap">
+                            <span>Biz ijtimoiy tarmoqlarda:</span>
+                            <div class="social-icons">
+                                <a href="https://t.me" target="_blank" class="social-btn tg" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                                <a href="https://instagram.com" target="_blank" class="social-btn insta" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://youtube.com" target="_blank" class="social-btn yt" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://linkedin.com" target="_blank" class="social-btn in" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map & Campus Visual Column -->
+                    <div class="map-wrapper glass-panel">
+                        <div class="map-header">
+                            <div class="map-badge"><i class="fa-solid fa-street-view"></i> Toshkent Markazi</div>
+                            <span class="live-pulse-badge"><span class="ping"></span> Ochiq</span>
+                        </div>
+                        
+                        <!-- Interactive Styled Google Maps Iframe -->
+                        <div class="iframe-container">
+                            <iframe 
+                                title="Meta IT School Manzili"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2998.026779417866!2d69.2045610765955!3d41.28652490223789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8a329d47d4e5%3A0xe4a1599388f7b767!2sBunyodkor%20Avenue%2C%20Tashkent!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <div class="campus-perks">
+                            <div class="c-perk"><i class="fa-solid fa-wifi text-cyan"></i> Yuqori tezlikdagi WiFi 6</div>
+                            <div class="c-perk"><i class="fa-solid fa-mug-hot text-yellow"></i> Bepul Qahva va Choy</div>
+                            <div class="c-perk"><i class="fa-solid fa-square-parking text-green"></i> Keng Avtoturargoh</div>
+                            <div class="c-perk"><i class="fa-solid fa-train-subway text-purple"></i> Metroga 2 daqiqa</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. FOOTER (Keng Formatli Pastki Qism) -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo">
+                    <div class="logo-icon logo-img-box">
+                        <img src="images/meta.png" alt="Meta IT School Logo" class="logo-img">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">META<span class="brand-gradient">.IT</span></span>
+                        <span class="logo-sub">SCHOOL</span>
+                    </div>
+                </a>
+                <p class="footer-about">
+                    Meta IT School — yangi avlod IT mutaxassislarini tayyorlovchi zamonaviy akademiya. 
+                    Amaliy dasturlar, xalqaro mentorlar va 480 000 so'mlik eng qulay oylik to'lov bilan orzuingizdagi kasbni egallang.
+                </p>
+                <div class="footer-badges">
+                    <span class="f-badge"><i class="fa-solid fa-shield-halved"></i> Litsenziyalangan Ta'lim</span>
+                    <span class="f-badge"><i class="fa-solid fa-code"></i> ISO 9001 Standarti</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Tezkor Havolalar</h4>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Bosh sahifa</a></li>
+                    <li><a href="#courses"><i class="fa-solid fa-chevron-right"></i> Kurslar katalogi</a></li>
+                    <li><a href="#tracks"><i class="fa-solid fa-chevron-right"></i> Frontend vs Backend</a></li>
+                    <li><a href="#cybersecurity"><i class="fa-solid fa-chevron-right"></i> Kiberxavfsizlik darslari</a></li>
+                    <li><a href="#mentors"><i class="fa-solid fa-chevron-right"></i> Bizning Ustozlar</a></li>
+                    <li><a href="#pricing"><i class="fa-solid fa-chevron-right"></i> Tariflar & To'lov</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Asosiy Yo'nalishlar</h4>
+                <ul class="footer-links">
+                    <li><a href="#courses"><i class="fa-solid fa-chevron-right"></i> Frontend React & Next.js</a></li>
+                    <li><a href="#courses"><i class="fa-solid fa-chevron-right"></i> Backend Node.js & NestJS</a></li>
+                    <li><a href="#cybersecurity"><i class="fa-solid fa-chevron-right"></i> Axborot Xavfsizligi & Ethical Hacking</a></li>
+                    <li><a href="#courses"><i class="fa-solid fa-chevron-right"></i> Python & AI Integratsiyasi</a></li>
+                    <li><a href="#courses"><i class="fa-solid fa-chevron-right"></i> DevOps & Docker Cloud</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">Aloqa & Yangiliklar</h4>
+                <p class="footer-contact-txt"><i class="fa-solid fa-phone text-cyan"></i> +998 (71) 200-00-99</p>
+                <p class="footer-contact-txt"><i class="fa-solid fa-envelope text-cyan"></i> info@metaschool.uz</p>
+                <p class="footer-contact-txt"><i class="fa-solid fa-location-dot text-cyan"></i> Toshkent sh., Chilonzor 42</p>
+
+                <div class="newsletter-box mt-3">
+                    <span class="newsletter-label">Grantlar va chegirmalardan xabardor bo'ling:</span>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="Emailingizni kiriting" required>
+                        <button type="submit" aria-label="Obuna bo'lish"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p class="copyright">
+                    &copy; 2026 Meta IT School. Barcha huquqlar himoyalangan. Oylik to'lov 480 000 so'm.
+                </p>
+                <div class="footer-bottom-links">
+                    <a href="#home">Maxfiylik siyosati</a>
+                    <span>•</span>
+                    <a href="#home">Ommaviy oferta</a>
+                    <span>•</span>
+                    <a href="#home">Xavfsizlik qoidalari</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3. RO'YXATDAN O'TISH (Registration Glassmorphism Modal) -->
+    <div class="modal-overlay" id="registrationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog glass-panel">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="modal-header">
+                <div class="modal-icon-badge">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <h3 id="modalTitle" class="modal-title">Meta IT School'ga <span class="gradient-text">Ro'yxatdan O'ting</span></h3>
+                <p class="modal-desc">
+                    Ma'lumotlaringizni to'ldiring va birinchi bepul amaliy darsga ega bo'ling. 
+                    Oylik to'lov: atigi <strong class="text-glow-accent">480 000 so'm</strong>!
+                </p>
+            </div>
+
+            <form id="registrationForm" class="modal-form">
+                <!-- Ism -->
+                <div class="form-group">
+                    <label for="regFullName">
+                        <i class="fa-solid fa-user"></i> To'liq Ismingiz (F.I.SH) <span class="req">*</span>
+                    </label>
+                    <input type="text" id="regFullName" name="fullName" placeholder="Masalan: Sardor Rustamov" required>
+                </div>
+
+                <!-- Telefon -->
+                <div class="form-group">
+                    <label for="regPhone">
+                        <i class="fa-solid fa-phone"></i> Telefon Raqamingiz <span class="req">*</span>
+                    </label>
+                    <input type="tel" id="regPhone" name="phone" placeholder="+998 (90) 123-45-67" required>
+                </div>
+
+                <!-- MAJBURIY YO'NALISH TANLOVI: Frontendmi yoki Backendmi? -->
+                <div class="form-group">
+                    <label class="selection-main-label">
+                        <i class="fa-solid fa-code-fork"></i> Siz qaysi yo'nalishni tanlaysiz? <span class="req">*</span>
+                    </label>
+                    
+                    <div class="interactive-track-selector">
+                        <!-- Option 1: Frontend -->
+                        <label class="track-select-card" for="trackFrontend">
+                            <input type="radio" id="trackFrontend" name="selectedTrack" value="Frontend Development" required checked>
+                            <div class="track-select-content">
+                                <div class="track-card-icon icon-cyan"><i class="fa-brands fa-react"></i></div>
+                                <div class="track-card-text">
+                                    <span class="track-name">Frontend Dasturlash</span>
+                                    <span class="track-sub">React, Next.js, UI/UX</span>
+                                </div>
+                                <div class="custom-radio-circle"></div>
+                            </div>
+                        </label>
+
+                        <!-- Option 2: Backend -->
+                        <label class="track-select-card" for="trackBackend">
+                            <input type="radio" id="trackBackend" name="selectedTrack" value="Backend Development">
+                            <div class="track-select-content">
+                                <div class="track-card-icon icon-emerald"><i class="fa-brands fa-node-js"></i></div>
+                                <div class="track-card-text">
+                                    <span class="track-name">Backend Dasturlash</span>
+                                    <span class="track-sub">Node.js, Nest, PostgreSQL</span>
+                                </div>
+                                <div class="custom-radio-circle"></div>
+                            </div>
+                        </label>
+
+                        <!-- Option 3: Cybersecurity -->
+                        <label class="track-select-card" for="trackCyber">
+                            <input type="radio" id="trackCyber" name="selectedTrack" value="Cybersecurity & Ethical Hacking">
+                            <div class="track-select-content">
+                                <div class="track-card-icon icon-purple"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="track-card-text">
+                                    <span class="track-name">Kiberxavfsizlik</span>
+                                    <span class="track-sub">Etik xakerlik, Tarmoq himoyasi</span>
+                                </div>
+                                <div class="custom-radio-circle"></div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Qulay ta'lim vaqti -->
+                <div class="form-group">
+                    <label for="studyTime"><i class="fa-regular fa-clock"></i> Qulay ta'lim vaqti</label>
+                    <select id="studyTime" name="studyTime">
+                        <option value="Ertalabki guruh (09:00 - 11:00)">Ertalabki guruh (09:00 - 11:00)</option>
+                        <option value="Tushki guruh (14:00 - 16:00)">Tushki guruh (14:00 - 16:00)</option>
+                        <option value="Kechki guruh (18:30 - 20:30)" selected>Kechki guruh (18:30 - 20:30)</option>
+                        <option value="Weekend (Shanba-Yakshanba)">Weekend (Shanba-Yakshanba)</option>
+                    </select>
+                </div>
+
+                <div class="modal-pricing-reminder">
+                    <i class="fa-solid fa-tag text-cyan"></i>
+                    <span>Kurs narxi: <strong>480 000 so'm / oyiga</strong> (Birinchi dars bepul)</span>
+                </div>
+
+                <button type="submit" class="btn btn-glow btn-block btn-lg" id="submitRegBtn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Ro'yxatdan O'tishni Tasdiqlash</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUCCESS MODAL (Chiroyli Tasdiqlash Oynasi) -->
+    <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true">
+        <div class="modal-dialog glass-panel success-dialog text-center">
+            <div class="success-icon-animation">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="success-title">Muvaffaqiyatli Yuborildi!</h3>
+            <p class="success-message" id="successDetails">
+                Arizangiz qabul qilindi. 15 daqiqa ichida maslahatchilarimiz siz bilan bog'lanib, bepul sinov darsiga yozishadi.
+            </p>
+            <div class="success-summary-box glass-panel" id="submissionSummary">
+                <!-- Dynamically filled with JS -->
+            </div>
+            <button class="btn btn-primary" id="successCloseBtn">
+                <i class="fa-solid fa-thumbs-up"></i>
+                <span>Tushunarli, Rahmat!</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Yuqoriga qaytish">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
